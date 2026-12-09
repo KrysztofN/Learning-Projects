@@ -641,9 +641,9 @@
             egg("dzwony", "Ding dong! Dokładnie wtedy powiemy sobie „tak” 💍");
         });
 
-        $("#egg-glass").addEventListener("click", (e) => {
-            burst(...centerOf(e.currentTarget), { chars: ["🍋", "🍓", "🧃", "○"], count: 18, spread: 140 });
-            egg("lemoniada", "Za to lemoniada poleje się strumieniami! 🍋");
+        $("#egg-party").addEventListener("click", (e) => {
+            burst(...centerOf(e.currentTarget), { chars: ["🎉", "💃", "🕺", "✦"], count: 18, spread: 140 });
+            egg("lemoniada", "Parkiet czeka, bawimy się do rana! 🎉");
         });
 
         document.querySelectorAll(".palette span").forEach((sw) => {
@@ -670,7 +670,7 @@
     }
 
     function memoryGame(stage) {
-        const icons = ["💍", "💐", "🎂", "💌", "🕊️", "🍋"];
+        const icons = ["💍", "💐", "🎂", "💌", "🕊️", "🍨"];
         const deck = [...icons, ...icons].sort(() => Math.random() - 0.5);
         const best = readBest("wedding-best-memory");
         const status = document.createElement("p");
@@ -726,7 +726,7 @@
 
     function snakeGame(stage) {
         const SIZE = 14;
-        const TREATS = ["💐", "🎂", "💌", "🍋", "🍓", "💍", "🧁"];
+        const TREATS = ["💐", "🎂", "💌", "🍨", "🍓", "💍", "🧁"];
         const DIRS = { up: [0, -1], down: [0, 1], left: [-1, 0], right: [1, 0] };
         const ARROWS = { up: "▲", left: "◀", down: "▼", right: "▶" };
         const KEYS = {
